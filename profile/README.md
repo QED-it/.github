@@ -14,6 +14,8 @@ We then evaluate how post-quantum primitives fit the system, weighing key and si
 
 We use Lean 4 to write machine-checked proofs of specific security properties. For a confidential transfer, for example, we can state precisely what it means to conserve value and prove that every transfer accepted by the model preserves that invariant.
 
+<a href="https://github.com/QED-it/keal"><img src="https://raw.githubusercontent.com/QED-it/keal/main/.github/assets/keal-mark.svg" alt="Keal logo" width="24" align="middle"></a> Our experimental tool [Keal](https://github.com/QED-it/keal) generates Lean 4 models from Rust crates so developers can prove properties of their code and recheck those proofs on every push.
+
 [See how we approach formal verification](https://qed-it.com/services/formal-verification/)
 
 ## Cryptographic audits
